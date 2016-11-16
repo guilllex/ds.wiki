@@ -1,3 +1,3 @@
-Python
-Mongodb
-Docker
+* Python
+* Mongodb
+* Docker
